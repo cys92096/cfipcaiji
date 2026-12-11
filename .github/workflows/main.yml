@@ -2,7 +2,7 @@ name: Scrape and Sync Cloudflare IPs
 
 on:
   schedule:
-    - cron: '10 */2 * * *'  # 每 2 小时自动运行一次
+    - cron: '10 */8 * * *'  # 每 2 小时自动运行一次
   workflow_dispatch: # 允许随时手动点击运行
 
 permissions:
